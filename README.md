@@ -40,6 +40,13 @@ RAG based AI project/
 
 - Python 3.x
 - pip
+- [Ollama](https://ollama.com/) for running local language models.
+  - Download and install Ollama from the official website.
+  - Pull the required models:
+    ```bash
+    ollama pull bge-m3 # For embeddings
+    ollama pull gemma3 # For inference
+    ```
 
 ### Installation
 
@@ -52,7 +59,7 @@ RAG based AI project/
 2. Create a virtual environment and activate it:
    ```bash
    python -m venv venv
-   .env\Scripts\activate
+   .\env\Scripts\activate
    ```
 
 3. Install the required dependencies:
@@ -102,7 +109,7 @@ To use this project, follow these steps in the specified order:
    - Run:
      ```bash
      python app.py
-     ```
+   ```
 
 7. **Access the RAG System**:
    - Open your web browser and navigate to `http://127.0.0.1:5000` (or the address shown in your terminal) to interact with the RAG system.
