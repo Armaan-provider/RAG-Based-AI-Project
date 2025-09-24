@@ -1,0 +1,11 @@
+# Ignore directories with large data files and processed outputs
+audios/
+jsons/
+videos/
+
+# Ignore temporary files
+tempCodeRunnerFile.py
+__pycache__
+
+
+Embeddings.joblib
