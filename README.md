@@ -26,6 +26,8 @@ RAG based AI project/
   - audios/
   - Embeddings.joblib
   - jsons/
+  - Merge_chunks.py
+  - newjsons/
   - process_incoming.py
   - process_videos.py
   - read_chunks.py
@@ -97,21 +99,28 @@ To use this project, follow these steps in the specified order:
      python audio_transcribe.py
      ```
 
-5. **Generate Embeddings**:
-   - Next, execute `Generate_embeddings.py` to create embeddings from the transcribed text.
+5. **Merge Chunks**:
+   - Once audio is transcribed, run `Merge_chunks.py` to merge the transcribed text chunks.
+   - Run:
+     ```bash
+     python Merge_chunks.py
+     ```
+
+6. **Generate Embeddings**:
+   - Next, execute `Generate_embeddings.py` to create embeddings from the merged text.
    - Run:
      ```bash
      python Generate_embeddings.py
      ```
 
-6. **Start the Flask Application**:
+7. **Start the Flask Application**:
    - Finally, start the Flask web application. The `process_incoming` module will be used automatically by `app.py`.
    - Run:
      ```bash
      python app.py
-   ```
+     ```
 
-7. **Access the RAG System**:
+8. **Access the RAG System**:
    - Open your web browser and navigate to `http://127.0.0.1:5000` (or the address shown in your terminal) to interact with the RAG system.
    - You can now input queries related to your video lecture content, and the AI will retrieve relevant information and generate responses.
 
