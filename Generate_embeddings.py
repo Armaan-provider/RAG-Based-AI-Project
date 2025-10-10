@@ -13,12 +13,12 @@ def create_embeddings(text_list):
 
     return embedding
 
-jsons = os.listdir('jsons')
+jsons = os.listdir('newjsons')
 my_dict = []
 chunk_id = 0
 
 for json_file in jsons:
-    with open(f'jsons/{json_file}') as f:
+    with open(f'newjsons/{json_file}') as f:
         content = json.load(f)
 
     print(f'creating embeddings for : {json_file}')

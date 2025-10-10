@@ -2,6 +2,7 @@
 audios/
 jsons/
 videos/
+newjsons/
 
 # Ignore temporary files
 tempCodeRunnerFile.py
