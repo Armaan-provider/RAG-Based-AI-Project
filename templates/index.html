@@ -8,15 +8,24 @@
 </head>
 <body>
     <h1>Ask a Question about the provided lectures</h1>
-    <form action="/ask" method="post">
+    <form id="question-form" action="/ask" method="post">
         <label for="question">Your Question:</label><br>
         <input type="text" id="question" name="question" size="50"><br><br>
         <input type="submit" value="Submit Question">
     </form>
 
+    <p id="thinking-message" style="display: none;">Thinking...</p>
+
     {% if response %}
         <h2>Response:</h2>
-        <p>{{ response }}</p>
+        <p id="response-paragraph">{{ response }}</p>
     {% endif %}
+
+    <script>
+        document.getElementById('question-form').addEventListener('submit', function() {
+            const thinkingMessage = document.getElementById('thinking-message');
+            thinkingMessage.style.display = 'block'; // Show "Thinking..." message
+        });
+    </script>
 </body>
 </html>
